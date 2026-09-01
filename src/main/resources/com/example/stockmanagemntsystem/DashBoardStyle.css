@@ -1,0 +1,436 @@
+.right{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-background-radius: 10px 0 0 10px;
+}
+.menu-Buttons{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-border-color: #fff;
+    -fx-border-radius: 3px;
+    -fx-background-radius: 3px;
+    -fx-border-width: 1px;
+    -fx-cursor: hand;
+ }
+
+.menu-Buttons:hover{
+    -fx-background-color: #fff;
+    -fx-background-radius: 3px;
+}
+
+.menu-Buttons:hover #icons{
+    -fx-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+
+.top{
+    -fx-background-color: #fff;
+}
+
+.white-bg{
+    -fx-background-color: #fff;
+    -fx-background-radius: 4px;
+}
+.colorfull-bg{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-background-radius: 4px;
+}
+.effect{
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 8,0,0,0);
+}
+
+.page-label{
+    -fx-text-fill:  linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-font-size: 16;
+    -fx-border-width: 0 5px 0 0;
+    -fx-border-color:  linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-padding: 0 5px 0 0;
+}
+
+.general-labels{
+    -fx-text-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-font-size: 16px;
+}
+
+.general-icons{
+    -fx-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+
+.card{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-background-radius: 4px;
+    -fx-cursor: hand;
+}
+.card:hover {
+    -fx-background-color: linear-gradient(to bottom, #4e0ccc, #940ccc);
+}
+
+.table-view{
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-border-color: linear-gradient(to bottom, #4e0ccc, #940ccc);
+    -fx-border-radius: 5px;
+    -fx-border-width: 1.5px;
+}
+
+.table-view .column-header-background{
+    -fx-background-color: linear-gradient(to bottom, #4e0ccc, #940ccc);
+    -fx-background-radius: 5px 5px 0 0;
+    -fx-background-insets:  0 0 0 0;
+}
+.table-view .column-header, .filter{
+    -fx-background-color: transparent;
+    -fx-size: 40px;
+}
+.table-view .column-header .label{
+    -fx-text-fill: #fff;
+}
+
+.table-view .table-row-cell .table-cell{
+    -fx-text-fill: linear-gradient(to bottom, #4e0ccc, #940ccc);
+    -fx-cursor: hand;
+}
+
+.table-view:focused .table-row-cell:selected{
+    -fx-background-color: linear-gradient(to bottom, #4e0ccc, #940ccc);
+    -fx-text-fill: #fff;
+    -fx-table-cell-border-color: #fff;
+}
+.table-view .table-row-cell:selected .table-cell{
+    -fx-background-color: linear-gradient(to bottom, #4e0ccc, #940ccc);
+    -fx-text-fill: #fff;
+    -fx-table-cell-border-color: #fff;
+}
+
+.textfields{
+    -fx-background-color: transparent;
+    -fx-border-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-border-radius: 4px;
+    -fx-text-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-font-size: 14px;
+}
+.textfields:focused{
+    -fx-border-width: 1.5px;
+}
+
+.operation-btn{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-background-radius: 4px;
+    -fx-text-fill: #fff;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+}
+
+.operation-btn:hover{
+    -fx-background-color: #fff;
+    -fx-text-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-border-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-border-radius: 4px;
+}
+
+.operation-btn:hover #dIcon{
+    -fx-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+.pans{
+    -fx-background-color: #fff;
+}
+
+.combo-boxes{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-background-radius: 4px;
+    -fx-text-fill: #fff;
+}
+
+.combo-boxes .text-field{
+    -fx-prompt-text-fill: white;
+    -fx-text-fill: #fff;
+    -fx-background-color: transparent;
+    -fx-font-size: 14px;
+}
+.combo-boxes .arrow-button{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+
+.combo-boxes .arrow{
+    -fx-background-color: #fff;
+}
+
+.combo-boxes .combo-box-popup .list-cell{
+    -fx-text-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-cursor: hand;
+}
+
+.combo-boxes .combo-box-popup .list-cell:hover{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-text-fill: #fff;
+}
+
+.combo-boxes .combo-box-popup .list-cell:selected{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-text-fill: #fff;
+}
+
+.picker{
+    -fx-background-color: #fff;
+    -fx-background-radius: 4px;
+    -fx-border-color:  linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-border-radius: 4px;
+    -fx-text-fill: #fff;
+    -fx-cursor: hand;
+}
+
+.picker .text-field{
+    -fx-prompt-text-fill:  linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-text-fill:  linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-background-color: transparent;
+    -fx-font-size: 14px;
+}
+.picker .arrow-button{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+
+.picker .arrow{
+    -fx-background-color: #fff;
+}
+
+.buttons{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-text-fill: #fff;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+}
+.buttons:hover{
+    -fx-background-color: #fff;
+    -fx-border-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-border-radius: 4px;
+    -fx-border-width: 1.5px;
+    -fx-text-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+
+.checksBox{
+    -fx-text-fill:  linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+.checksBox .box{
+    -fx-background-color: transparent;
+    -fx-border-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-border-width: 1px;
+    -fx-cursor: hand;
+    -fx-border-radius: 2px;
+}
+
+.checksBox:selected .box{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+.checksBox:selected .mark{
+    -fx-background-color: #fff;
+}
+
+.tab-pane{
+    -fx-background-color: #fff;
+    -fx-border-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-border-radius: 4px;
+}
+
+.tab-pane .tab{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-border-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-border-radius: 4px 4px 0 0;
+    -fx-border-width: 0;
+    -fx-padding: 10px;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-focus-color: transparent;
+}
+
+.tab-pane .tab:selected{
+    -fx-border-width: 2;
+    -fx-border-radius: 4px 4px 0 0;
+}
+
+.tab-pane .tab-label{
+    -fx-text-fill: #fff;
+}
+
+.tab-pane .tab-header-background{
+     -fx-background-color: #fff;
+    -fx-border-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+}
+
+.radio-button {
+    -fx-text-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+}
+
+.radio-button .radio{
+    -fx-background-color: #fff;
+    -fx-border-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-border-radius: 12;
+    -fx-border-width: 2;
+}
+
+.radio-button:selected .radio .dot{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+.lecture-labels{
+    -fx-text-fill:  linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-font-size: 12px;
+}
+
+.red-notifications{
+    -fx-border-color: red;
+    -fx-border-radius: 4px;
+    -fx-border-width: 1.5px;
+}
+
+.redotifi{
+    -fx-border-color: red;
+    -fx-border-radius: 4px;
+}
+
+.warning-notifications{
+    -fx-border-color: orange;
+    -fx-border-radius: 4px;
+    -fx-border-width: 1.5px;
+}
+
+.warNotifi{
+    -fx-border-color: orange;
+    -fx-border-radius: 4px;
+}
+
+.outdateStock{
+    -fx-border-color: blue;
+    -fx-border-radius: 4px;
+    -fx-border-width: 1.5px;
+}
+
+.outNotif{
+    -fx-border-color: blue;
+    -fx-border-radius: 4px;
+}
+
+.GeneralBorder{
+    -fx-border-color:  linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-border-radius: 4px;
+}
+
+.customeTextFields{
+    -fx-border-color:  linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-border-width:  0 0 1.3px 0;
+    -fx-background-color: #fff;
+    -fx-text-fill:  linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-font-size: 14px;
+}
+
+.tooltip{
+    -fx-background-color:  linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-background-radius: 4px;
+    -fx-border-color: #fff;
+    -fx-border-radius: 4px;
+    -fx-border-width: 1.5px;
+    -fx-text-fill: #fff;
+    -fx-font-size: 14px;
+}
+.scroll-bar{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-cursor: hand;
+}
+.scroll-bar .track{
+    -fx-background-color: #fff;
+    -fx-border-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-background-radius: 80px;
+}
+.scroll-bar .thumb{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-background-radius: 80px;
+
+}
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow{
+    -fx-background-color: #fff;
+}
+
+.spinner{
+   -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-border-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-border-radius: 4px;
+    -fx-cursor: hand;
+}
+.spinner .text-field{
+    -fx-background-color: #fff;
+    -fx-text-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-font-size: 14px;
+}
+.spinner .arrow{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+.spinner .increment-arrow-button,
+.spinner .decrement-arrow-button{
+     -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+.spinner .increment-arrow,
+.spinner .decrement-arrow{
+    -fx-background-color:  #fff;
+}
+
+.chart{
+    -fx-background-color: #fff;
+    -fx-padding: 10px;
+}
+.axis{
+    -fx-text-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+.axis .axis-line{
+    -fx-stroke: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+
+.chart-legend{
+    -fx-background-color: transparent;
+    -fx-padding: 6px;
+}
+
+.chart-legend-item-symbol{
+    -fx-background-radius: 6px;
+    -fx-padding: 6px;
+}
+.chart-legend-item{
+    -fx-text-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+
+.bar-chart{
+    -fx-background-color: #fff;
+}
+.chart-bar {
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-background-insets: 0,1,2;
+    -fx-background-radius: 5 5 0 0, 4 4 0 0, 3 3 0 0;
+}
+.area-chart{
+    -fx-background-color: #fff;
+}
+.area-chart .chart-series-area-fill{
+    -fx-fill: linear-gradient(from 0% 0% to 0% 100%,
+    rgba(78,12,204,0.6),
+    rgba(174, 6, 193, 0.2));
+}
+.chart-series-line{
+    -fx-stroke: #940ccc;
+    -fx-stroke-width: 1.5px;
+}
+.chart-series-symbol { /* solid square */
+    -fx-fill: #fff;
+    -fx-stroke: #940ccc;
+}
+.area-chart1{
+    -fx-background-color: #fff;
+}
+.area-chart1 .default-color0.chart-series-area-fill{
+    -fx-fill: linear-gradient(from 0% 0% to 0% 100%,
+    rgba(98, 230, 9, 0.71),
+    rgba(106, 227, 11, 0.36));
+}
+.area-chart1 .default-color1.chart-series-area-fill{
+    -fx-fill: linear-gradient(from 0% 0% to 0% 100%,
+    rgba(255, 0, 58, 0.71),
+    rgba(255, 19, 82, 0.36));
+}

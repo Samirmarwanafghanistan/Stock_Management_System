@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIcon?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.InnerShadow?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="238.0" prefWidth="402.0" styleClass="main" stylesheets="@AlertsCSS.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.stockmanagemntsystem.InputDialog">
+   <children>
+      <AnchorPane fx:id="main_form" layoutX="75.0" prefHeight="238.0" prefWidth="402.0" styleClass="main-form" stylesheets="@AlertsCSS.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <AnchorPane prefHeight="55.0" prefWidth="402.0" styleClass="top" stylesheets="@AlertsCSS.css">
+               <children>
+                  <Label fx:id="Header_Text" alignment="CENTER" layoutX="107.0" layoutY="13.0" prefHeight="30.0" prefWidth="188.0" textFill="WHITE">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </Label>
+                  <AnchorPane layoutX="343.0" layoutY="6.0" prefHeight="45.0" prefWidth="45.0" styleClass="icon" stylesheets="@AlertsCSS.css">
+                     <children>
+                        <FontAwesomeIcon fill="RED" glyphName="WARNING" layoutX="8.0" layoutY="32.0" size="2.5em" />
+                     </children>
+                  </AnchorPane>
+                  <Label alignment="CENTER" layoutX="109.0" layoutY="14.0" prefHeight="30.0" prefWidth="188.0" stylesheets="@AlertsCSS.css" text="کاربر عزیز!" textFill="WHITE">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </Label>
+               </children>
+               <padding>
+                  <Insets left="-2.0" />
+               </padding>
+            </AnchorPane>
+            <Label alignment="TOP_CENTER" contentDisplay="RIGHT" layoutX="23.0" layoutY="63.0" prefHeight="61.0" prefWidth="359.0" styleClass="contentText" stylesheets="@AlertsCSS.css" text="برای ساختن حساب جدید نوع مدیر لطفاُ جواز نمبر سافتویر را وارد کنید." textAlignment="CENTER" textFill="WHITE" wrapText="true">
+               <font>
+                  <Font name="System Bold" size="16.0" />
+               </font>
+            </Label>
+            <Button fx:id="okay_btn" layoutX="211.0" layoutY="193.0" mnemonicParsing="false" onAction="#okayBtn" prefHeight="35.0" prefWidth="105.0" styleClass="operation-btn" stylesheets="@AlertsCSS.css" text="بلی" />
+            <Button fx:id="cancelBtn" layoutX="86.0" layoutY="193.0" mnemonicParsing="false" onAction="#closeBtn" prefHeight="35.0" prefWidth="105.0" styleClass="operation-btn" stylesheets="@AlertsCSS.css" text="لغوه" />
+            <TextField fx:id="texField" layoutX="61.0" layoutY="128.0" nodeOrientation="RIGHT_TO_LEFT" prefHeight="35.0" prefWidth="280.0" promptText="جواز نمبر سافتویر" styleClass="textFields" stylesheets="@AlertsCSS.css">
+               <padding>
+                  <Insets left="40.0" />
+               </padding>
+            </TextField>
+            <FontAwesomeIcon glyphName="LIST_ALT" layoutX="309.0" layoutY="155.0" size="2em" styleClass="icon" text="" />
+            <Label fx:id="alert" alignment="TOP_CENTER" contentDisplay="RIGHT" layoutX="23.0" layoutY="167.0" prefHeight="0.0" prefWidth="359.0" text="لطفا جواز نمبر  را وارد کنید!" textAlignment="CENTER" textFill="RED" visible="false" wrapText="true">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+   </children>
+   <effect>
+      <InnerShadow />
+   </effect>
+</AnchorPane>

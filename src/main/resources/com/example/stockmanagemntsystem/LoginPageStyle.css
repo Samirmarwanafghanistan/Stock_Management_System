@@ -1,0 +1,191 @@
+.main-form{
+    -fx-background-radius: 20px;
+}
+.form{
+    -fx-background-color: white;
+    -fx-background-radius: 20px;
+}
+.card-form{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-background-radius: 10px;
+}
+.left-form{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-background-radius: 20px 10px 10px 20px;
+}
+.right-form{
+    -fx-background-color: white;
+    -fx-background-radius: 0 20px 20px 0;
+}
+.close-btn{
+    -fx-background-color: transparent;
+    -fx-border-color: white;
+    -fx-border-radius: 50px;
+    -fx-cursor: hand;
+}
+.minimize-btn{
+    -fx-background-color: transparent;
+    -fx-border-color: white;
+    -fx-border-radius: 50px;
+    -fx-cursor: hand;
+}
+.close-btn:hover{
+    -fx-background-color: #ff0000;
+    -fx-border-color: transparent;
+    -fx-background-radius: 50px;
+}
+.minimize-btn:hover{
+    -fx-background-color: #ffbd00;
+    -fx-border-color: transparent;
+    -fx-background-radius: 50px;
+}
+.card-close{
+    -fx-background-color: #ff0000;
+    -fx-background-radius: 50px;
+    -fx-cursor: hand;
+}
+.bottom-card{
+    -fx-background-color: white;
+    -fx-background-radius: 0 0 10px 10px;
+}
+.textFields {
+    -fx-background-color: transparent;
+    -fx-border-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-prompt-text-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-text-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-font-size: 13px;
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+}
+
+.textFields:focused{
+    -fx-border-width: 1.5px;
+}
+
+.icon{
+    -fx-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+
+.checksBox .box{
+    -fx-background-color: transparent;
+    -fx-border-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-border-width: 1px;
+    -fx-cursor: hand;
+    -fx-border-radius: 2px;
+}
+
+.checksBox:selected .box{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+.checksBox:selected .mark{
+    -fx-background-color: #fff;
+}
+
+.login-btn {
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-background-radius: 4px;
+    -fx-text-fill: #fff;
+    -fx-cursor: hand;
+}
+
+.login-btn:hover{
+    -fx-background-color: transparent;
+    -fx-border-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-border-radius: 4px;
+    -fx-text-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+
+.login-btn:hover #login {
+    -fx-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+
+.login-btn:hover #btnIcon{
+    -fx-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+
+.hyperlinks{
+    -fx-text-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-font-size: 13px;
+    -fx-border-color: transparent;
+}
+
+.lab{
+    -fx-text-fill: #4e0ccc;
+    -fx-font-size: 14px;
+}
+
+.generalinfo-card{
+    -fx-border-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-background-color: #fff;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1.5px;
+}
+
+.image{
+    -fx-background-color: transparent;
+    -fx-background-radius: 4px;
+    -fx-border-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-border-radius: 4px;
+}
+
+.info-label{
+    -fx-border-width: 0 6px 0 0;
+    -fx-padding: 0 6px 0 0;
+    -fx-border-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-text-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-font-size: 14px;
+}
+
+.progressBars .track{
+    -fx-background-radius: 0;
+}
+.progressBars .bar{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-stroke:  linear-gradient(to right bottom, #4e0ccc, #940ccc);;
+}
+
+.circle-fill{
+    -fx-stroke: linear-gradient(to right bottom, #4e0ccc, #940ccc);;
+}
+
+.combo-boxes{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-background-radius: 4px;
+    -fx-text-fill: #fff;
+}
+
+.combo-boxes .text-field{
+    -fx-prompt-text-fill: white;
+    -fx-text-fill: #fff;
+    -fx-background-color: transparent;
+    -fx-font-size: 14px;
+}
+.combo-boxes .arrow-button{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+
+.combo-boxes .arrow{
+    -fx-background-color: #fff;
+}
+
+.combo-boxes .combo-box-popup .list-cell{
+    -fx-text-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-cursor: hand;
+}
+
+.combo-boxes .combo-box-popup .list-cell:hover{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-text-fill: #fff;
+}
+
+.combo-boxes .combo-box-popup .list-cell:selected{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-text-fill: #fff;
+}
+
+
+
+
+
+
+

@@ -1,0 +1,54 @@
+
+.main{
+    -fx-background-color: transparent;
+}
+.main-form{
+    -fx-background-color: white;
+    -fx-background-radius: 8px;
+}
+.top{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-background-radius: 8px  8px 0 0;
+}
+.icon{
+    -fx-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+.textFields {
+    -fx-background-color: transparent;
+    -fx-border-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-prompt-text-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-text-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-font-size: 13px;
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+}
+
+.textFields:focused{
+    -fx-border-width: 1.5px;
+}
+.icon{
+    -fx-background-color: white;
+    -fx-background-radius: 50px;
+}
+
+.contentText {
+    -fx-text-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+
+.operation-btn{
+    -fx-background-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-background-radius: 4px;
+    -fx-text-fill: #fff;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+}
+.operation-btn:hover{
+    -fx-background-color: transparent;
+    -fx-border-color: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+    -fx-border-radius: 4px;
+    -fx-text-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
+
+.operation-btn:hover #icon{
+    -fx-fill: linear-gradient(to right bottom, #4e0ccc, #940ccc);
+}
